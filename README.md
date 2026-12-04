@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e05500,100:ff6b00&height=160&section=header&text=Kerim%20Ek%C5%9Fi&fontSize=50&fontColor=ffffff&desc=Backend%20%26%20Systems%20Developer&descAlignY=52&textBg=false&fontAlignY=32&descSize=18" alt="Kerim Ekşi" width="100%"/>
+<img src="assets/header.png" alt="Kerim Ekşi" width="100%"/>
 
 **Linux/Ubuntu** server management, **Nginx**, Cloudflare, and high-performance backend architectures.<br/>
 I build AI integrations and system automation solutions.
@@ -47,8 +47,8 @@ Also on the site: free browser [tools](https://kerimeksi.com/tools/) (IP lookup,
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ilykrm7&show_icons=true&hide_border=true&disable_animations=true&bg_color=00000000&title_color=ff6b00&icon_color=ff8c33&text_color=c9d1d9"/>
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ilykrm7&show_icons=true&hide_border=true&disable_animations=true&bg_color=00000000&title_color=ff6b00&icon_color=ff8c33&text_color=24292f"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png"/>
+  <img alt="GitHub istatistikleri" src="assets/stats-light.png"/>
 </picture>
 
 <br/>
